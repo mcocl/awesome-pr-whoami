@@ -43,8 +43,9 @@
 | 20   | [autolak](https://github.com/autolak)               | python, LLM                    | 좋은 강의 감사합니다 |
 | 21   | [leechimins](https://github.com/leechimins)         | C, Python, Game Programming    | 깃허브 너무 어렵네요... 열심히 연습해야겠어요!!      |
 | 22   | [seoeunbi25](https://github.com/seoeunbi25)         | Python, C++                    | 좋은 강의 감사합니다!! 
-| 23   | [JaeEun1016](https://github.com/JaeEun1016)           | React, Node.js                 | 파이팅
+| 23   | [JaeEun1016](https://github.com/JaeEun1016)         | React, Node.js                 | 파이팅
 | 24   | [spacetravelerJ](https://github.com/spacetravelerJ) | c++, python                    | git 강의 감사합니다. 열심히 배워야겠어요             |
 | 25   | [juyoung07](https://github.com/juyoung07)           | Java, Spring, Node.js, Kotlin  | 유명한 앱을 개발하는 개발자가 됩겁니다. 다들 꿈을 이루길! |
 | 26   | [pjh38](https://github.com/pjh38)                   | python                         | 좋은 강의 감사합니다.       |
 | 27   | [hwanghb](https://github.com/hwanghb)               | Python, C++                    | 좋은 강의 너무 감사합니다! |
+| 27   | [ldg-96](https://github.com/ldg-96)                 | React, Node.js                 | 강의 잘봤습니다! |
